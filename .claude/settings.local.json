@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /Users/kimyounhee/Dev/nestgg status)",
+      "Bash(gh auth *)"
+    ]
+  }
+}
